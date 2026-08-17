@@ -1,0 +1,6 @@
+{
+  "name": "CODEX Studio Portfolio",
+  "description": "Single-page portfolio website for CODEX, a luxury e-commerce studio specializing in brand identity, packaging design, Shopify e-commerce development, and copywriting for luxury and skincare brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
